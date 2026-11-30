@@ -27,5 +27,5 @@ hm.KeyUp = handle_key
 hm.start()
 
 loop = asyncio.get_event_loop()
-asyncio.get_event_loop().run_until_complete(websockets.serve(serve, 'localhost', 8765))
+asyncio.get_event_loop().run_until_complete(websockets.serve(serve, 'localhost', 8766))
 asyncio.get_event_loop().run_forever()

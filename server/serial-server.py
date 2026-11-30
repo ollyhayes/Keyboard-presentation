@@ -63,6 +63,6 @@ receive_thread = Thread(target=receive_keycodes)
 receive_thread.start()
 
 loop = asyncio.get_event_loop()
-asyncio.get_event_loop().run_until_complete(websockets.serve(serve, 'localhost', 8765))
+asyncio.get_event_loop().run_until_complete(websockets.serve(serve, 'localhost', 8766))
 asyncio.get_event_loop().run_until_complete(send_codes())
 asyncio.get_event_loop().run_forever()
