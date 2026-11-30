@@ -4,11 +4,9 @@ A live, on-screen view of my split keyboard (a 42-key [Corne](https://github.com
 
 I built it for a talk about keyboard layouts and keymaps. With so few keys, most characters sit on layers (symbols, navigation, numbers, function keys), and a slide can't show how that works. This lets the audience watch the keyboard while I type with some nice smooth animations.
 
-![The base layer, rendered by this project](https://i.imgur.com/uxLJzul.png)
+![Typing on the keyboard, with keys lighting up and layers switching](docs/demo.gif)
 
 The screenshots of every layer in [my keymap's readme](https://github.com/ollyhayes/qmk_firmware/blob/master/keyboards/crkbd/keymaps/ollyhayes/readme.md) were made with this project.
-
-<!-- TODO: add a GIF of it running, e.g. ![demo](docs/demo.gif) -->
 
 ## Firmware
 
